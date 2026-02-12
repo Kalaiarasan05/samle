@@ -1,0 +1,51 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShopEase AI Support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/chat.css') }}">
+</head>
+<body>
+  <div class="orb orb-a" aria-hidden="true"></div>
+  <div class="orb orb-b" aria-hidden="true"></div>
+
+  <main class="chat-shell" aria-label="Chatbot interface">
+    <header class="chat-header">
+      <div>
+        <p class="eyebrow">ShopEase Virtual Assistant</p>
+        <h1>Customer Support Chat</h1>
+      </div>
+      <button id="reset-chat" class="ghost-btn" type="button">Reset</button>
+    </header>
+
+    <section class="chip-row" aria-label="Quick questions">
+      <button class="chip" type="button" data-message="Where is my order?">Track order</button>
+      <button class="chip" type="button" data-message="How do I get a refund?">Refund</button>
+      <button class="chip" type="button" data-message="What are your shipping options?">Shipping</button>
+      <button class="chip" type="button" data-message="What payment methods do you accept?">Payment</button>
+      <button class="chip" type="button" data-message="How can I contact support?">Contact</button>
+    </section>
+
+    <section id="messages" class="messages" aria-live="polite" aria-label="Chat messages"></section>
+
+    <form id="chat-form" class="composer" novalidate>
+      <label for="message-input" class="sr-only">Type your message</label>
+      <textarea id="message-input" maxlength="500" rows="1" placeholder="Ask about orders, returns, shipping, payments..." required></textarea>
+      <button id="send-btn" type="submit">Send</button>
+    </form>
+  </main>
+
+  <template id="message-template">
+    <article class="message">
+      <div class="bubble"></div>
+      <time class="stamp"></time>
+    </article>
+  </template>
+
+  <script src="{{ url_for('static', filename='js/chat.js') }}" defer></script>
+</body>
+</html>

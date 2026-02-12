@@ -1,0 +1,144 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "good morning", "good afternoon",
+        "good evening", "greetings", "what's up", "howdy", "hi there"
+      ],
+      "responses": [
+        "Hello! Welcome to ShopEase Customer Support. How can I help you today?",
+        "Hi there! I'm here to assist you with your queries.",
+        "Greetings! What can I do for you today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you", "talk to you later", "catch you later",
+        "thanks bye", "gotta go", "take care", "see you soon"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you soon! Feel free to return if you need more help.",
+        "Thanks for contacting ShopEase. Take care!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks", "thank you", "appreciate it", "thanks a lot",
+        "thank you so much", "thx", "many thanks", "much appreciated"
+      ],
+      "responses": [
+        "You're welcome! Happy to help!",
+        "My pleasure! Is there anything else I can assist with?",
+        "Glad I could help!"
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "where is my order", "track order", "order status", "check my order",
+        "order tracking", "when will my order arrive", "shipping status",
+        "my package", "delivery status", "order location", "hasn't arrived"
+      ],
+      "responses": [
+        "I can help you track your order! Please provide your order ID (format: ORD12345), and I'll check the status for you.",
+        "To check your order status, please share your order number. It should look like ORD12345.",
+        "I'd be happy to look up your order. Could you provide your order ID?"
+      ]
+    },
+    {
+      "tag": "return_refund",
+      "patterns": [
+        "return", "refund", "money back", "return policy", "how to return",
+        "cancel order", "refund status", "send back", "exchange product",
+        "wrong item", "damaged product", "not satisfied"
+      ],
+      "responses": [
+        "Our return policy allows returns within 30 days of delivery. Items must be unused and in original packaging. Would you like to initiate a return?",
+        "You can return most items within 30 days for a full refund. Visit our Returns Portal or share your order ID for assistance.",
+        "Refunds are processed within 5-7 business days after we receive the returned item. Do you have a specific order you'd like to return?"
+      ]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": [
+        "payment methods", "how to pay", "payment options", "accepted cards",
+        "can i pay with", "payment", "credit card", "debit card", "paypal",
+        "cash on delivery", "cod", "upi", "net banking"
+      ],
+      "responses": [
+        "We accept Credit/Debit Cards (Visa, MasterCard, Amex), PayPal, UPI, Net Banking, and Cash on Delivery.",
+        "You can pay using major credit cards, digital wallets, or choose Cash on Delivery for eligible orders.",
+        "We support multiple payment methods including cards, UPI, and PayPal for your convenience."
+      ]
+    },
+    {
+      "tag": "working_hours",
+      "patterns": [
+        "working hours", "opening hours", "what time", "when are you open",
+        "customer support hours", "timings", "available when", "support time",
+        "office hours", "when can i call"
+      ],
+      "responses": [
+        "Our customer support is available 24/7! Feel free to reach out anytime.",
+        "We're here to help you around the clock - 24 hours a day, 7 days a week!",
+        "Customer support operates 24/7. You can also email us at support@shopease.com"
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact", "phone number", "email", "how to reach you",
+        "contact details", "customer support number", "helpline",
+        "support email", "reach out", "get in touch"
+      ],
+      "responses": [
+        "You can reach us at:\n📞 Phone: 1-800-SHOPEASE\n📧 Email: support@shopease.com\n💬 Live Chat: Available 24/7",
+        "Contact ShopEase Support:\nPhone: 1-800-746-7327\nEmail: support@shopease.com\nOr continue chatting here!",
+        "We're available via phone at 1-800-SHOPEASE or email at support@shopease.com. You can also use this chat!"
+      ]
+    },
+    {
+      "tag": "shipping_info",
+      "patterns": [
+        "shipping", "delivery", "how long delivery", "shipping cost",
+        "delivery charges", "free shipping", "delivery time", "shipping fee",
+        "how much shipping", "express delivery", "fast delivery"
+      ],
+      "responses": [
+        "Standard shipping takes 5-7 business days and costs $5. Free shipping on orders over $50!",
+        "We offer:\n• Standard (5-7 days): $5\n• Express (2-3 days): $15\n• Free shipping on orders above $50",
+        "Delivery typically takes 5-7 business days. Express shipping available for faster delivery!"
+      ]
+    },
+    {
+      "tag": "product_availability",
+      "patterns": [
+        "in stock", "available", "product availability", "do you have",
+        "out of stock", "when will it be available", "inventory",
+        "product stock", "backorder", "restock"
+      ],
+      "responses": [
+        "To check product availability, please provide the product name or SKU, and I'll verify stock for you.",
+        "I can help check if an item is in stock. What product are you interested in?",
+        "Product availability varies. Share the product details, and I'll check our inventory!"
+      ]
+    },
+    {
+      "tag": "account_help",
+      "patterns": [
+        "account", "login", "password", "reset password", "forgot password",
+        "username", "account issue", "can't login", "locked account",
+        "sign in problem", "account recovery"
+      ],
+      "responses": [
+        "For account issues, you can reset your password at shopease.com/reset or contact us at support@shopease.com",
+        "Having trouble logging in? Use the 'Forgot Password' link on our login page or I can help you further.",
+        "Account assistance: Visit our Help Center or email support@shopease.com with your registered email."
+      ]
+    }
+  ]
+}
